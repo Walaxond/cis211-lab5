@@ -13,7 +13,7 @@ menu = {
 
 sample_sales = {
 "Product": ["cupcake", "cookie", "muffin", "scone", "brownie"],
-"Units sold": [18, 30, 12, 15],
+"Units sold": [18, 30, 12, 15, 22],
 }
 
 # TODO 1: Apply a 10% discount when the original item subtotal is $50.00 or more
