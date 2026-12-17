@@ -33,12 +33,12 @@ st.write("A class practice app that calculates a quote.")
 
 # TODO 3: Sidebar input controls for the customer's quote
 with st.sidebar:
-st.header("Order options")
-customer_name = st.text_input("Customer name or nickname")
-product = st.selectbox("Product", options=list(menu.keys()))
-quantity = st.number_input("Quantity", min_value=1, max_value=30, value=1, step=1)
-fulfillment = st.selectbox("Fulfillment", options=["Pickup", "Delivery"])
-show_chart = st.checkbox("Show sample sales chart", value=True)
+    st.header("Order options")
+    customer_name = st.text_input("Customer name or nickname")
+    product = st.selectbox("Product", options=list(menu.keys()))
+    quantity = st.number_input("Quantity", min_value=1, max_value=30, value=1, step=1)
+    fulfillment = st.selectbox("Fulfillment", options=["Pickup", "Delivery"])
+    show_chart = st.checkbox("Show sample sales chart", value=True)
 
 # TODO 4: Compute quote amounts in the required sequence
 unit_price = menu[product]
