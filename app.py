@@ -19,7 +19,7 @@ sample_sales = {
 # TODO 1: Apply a 10% discount when the original item subtotal is $50.00 or more
 def apply_discount(subtotal):
     if subtotal >= 50.00:
-        return round(subtotal * 0.90, 2)
+            return round(subtotal * 0.90, 2)
         return subtotal
 
 # TODO 2: Charge $5.99 delivery unless the original item subtotal is $35.00 or more
